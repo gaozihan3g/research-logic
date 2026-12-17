@@ -1,4 +1,4 @@
 interface:
   display_name: "research-logic"
-  short_description: "梳理研究逻辑，联网核验研究空白，诊断逻辑关系并提出修改建议"
-  default_prompt: "请使用 $research-logic，先用七环节表格呈现我的研究构想，再联网选取一篇关键文献核验研究空白，逐项诊断逻辑关系并给出修改建议。"
+  short_description: "梳理七环节研究逻辑，核验研究空白，判断重要性、新颖性与严谨性"
+  default_prompt: "请使用 $research-logic 梳理我的七环节研究逻辑，联网核验研究空白，诊断八组关系，分别判断重要性、新颖性和严谨性，并给出修改建议。"
